@@ -1,2 +1,4 @@
 .venv/
 .models/
+work/models/ner_roberta/model-best/transformer/model
+work/models/ner_roberta/model-last/transformer/model
